@@ -1,0 +1,13 @@
+procedure_code,procedure_desc,procedure_level,base_cost
+99211,Minor office visit,1,60
+99213,Routine office visit,1,110
+85025,Complete blood count,1,35
+71046,Chest X-ray,1,140
+93000,ECG,2,90
+45378,Colonoscopy,2,1200
+70553,Brain MRI,2,1800
+29881,Knee arthroscopy,2,4500
+99215,Complex office visit,3,300
+33533,Coronary bypass,3,38000
+27447,Total knee replacement,3,32000
+47562,Gallbladder removal,3,9500

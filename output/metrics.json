@@ -1,0 +1,33 @@
+{
+  "rule_flag": {
+    "precision": 0.976,
+    "recall": 0.96,
+    "f1": 0.968,
+    "flagged": 7231
+  },
+  "km_flag": {
+    "precision": 0.332,
+    "recall": 0.32,
+    "f1": 0.326,
+    "flagged": 7070
+  },
+  "iso_flag": {
+    "precision": 0.868,
+    "recall": 0.834,
+    "f1": 0.851,
+    "flagged": 7070
+  },
+  "final_flag": {
+    "precision": 0.898,
+    "recall": 0.962,
+    "f1": 0.929,
+    "flagged": 7879
+  },
+  "recall_by_anomaly_type": {
+    "duplicate": 1.0,
+    "impossible_stay": 1.0,
+    "inflated_billing": 1.0,
+    "provider_overbilling": 0.917,
+    "upcoding": 1.0
+  }
+}

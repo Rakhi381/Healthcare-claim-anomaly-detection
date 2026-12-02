@@ -1,0 +1,11 @@
+diagnosis_code,diagnosis_desc,diagnosis_level
+J00,Common cold,1
+R51,Headache,1
+M54.5,Low back pain,1
+Z00.0,General checkup,1
+E11.9,Type 2 diabetes,2
+I10,Hypertension,2
+K80.2,Gallstones,2
+M17.1,Knee osteoarthritis,2
+I25.1,Coronary artery disease,3
+C18.9,Colon cancer,3
